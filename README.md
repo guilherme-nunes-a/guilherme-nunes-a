@@ -1,0 +1,38 @@
+# Olá, eu sou o Guilherme 👋
+
+**Analista de Dados e BI em transição de carreira**, com experiência no mercado imobiliário em contratos, relacionamento com cliente (CRC) e backoffice comercial.
+
+Passei os últimos anos do lado do negócio: acompanhei lançamentos e entregas de empreendimentos, coordenei equipes de contratos e CRC e cuidei de processos de qualidade em incorporadoras. Foi nessa rotina que vi o quanto as decisões dependem de dados organizados, e hoje transformo essa experiência em análises, modelos e painéis.
+
+📍 Campo Grande, MS · 🎯 Em busca de oportunidades como **Analista de BI** ou **Analista de Dados**
+
+---
+
+## 🔎 O que eu levo para a área de dados
+
+- **Conhecimento do negócio:** jornada do cliente no imobiliário, do contrato à entrega das chaves, com seus indicadores, gargalos e dores reais
+- **Visão de processo:** gestão de projetos, procedimentos de qualidade e padronização de rotinas
+- **Rigor analítico:** formação em Direito, com cuidado especial com conformidade e LGPD
+
+## 🛠️ Ferramentas
+
+`Python` · `SQL` · `SQLite` · `Excel avançado` · `Power BI` · `Git` · `GitHub Actions`
+
+## 📂 Projetos
+
+| Projeto | O que mostra |
+|---|---|
+| [**Gestão de Plantões de Vendas**](https://github.com/guilherme-nunes-a/gestao-plantoes-vendas) · [▶️ MVP online](https://guilherme-nunes-a.github.io/gestao-plantoes-vendas/) | Case real de backoffice comercial recriado com dados fictícios: ETL em Python, modelo estrela, SQL dos indicadores, painel gerencial, testes e CI |
+| [**DIO Agent na Prática**](https://github.com/guilherme-nunes-a/dio-agent-na-pratica) | Agente de IA desenvolvido na formação "IA na Prática" da DIO |
+
+> Todos os projetos usam dados fictícios gerados por script. Nenhum dado real de empresas ou pessoas é publicado.
+
+## 🎓 Formação
+
+- **MBA em Gestão de Projetos**, USP/Esalq (conclusão em dez/2026)
+- **Pós-graduação em Gestão de Negócios, Inovação e Liderança**, Insted (2025)
+- **Bacharelado em Direito**, Universidade Católica Dom Bosco (2019)
+
+## 📫 Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Guilherme%20Arguello-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/guilherme-nunes-de-andrade-arguello-706b13204/)
