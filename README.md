@@ -29,7 +29,8 @@ Passei os últimos anos do lado do negócio: acompanhei lançamentos e entregas 
 
 ## Formação
 
-- **MBA em Gestão de Projetos**, USP/Esalq (conclusão em dez/2026)
+- **Formação Power BI Analyst**, DIO (conclusão em Jan/2027)
+- **MBA em Gestão de Projetos**, USP/Esalq (conclusão em Jun/2027)
 - **Pós-graduação em Gestão de Negócios, Inovação e Liderança**, Insted (2025)
 - **Bacharelado em Direito**, Universidade Católica Dom Bosco (2019)
 
