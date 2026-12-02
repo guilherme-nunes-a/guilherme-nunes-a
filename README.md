@@ -10,7 +10,7 @@ Passei os últimos anos do lado do negócio: acompanhei lançamentos e entregas 
 
 ## O que eu levo para a área de dados
 
-- **Conhecimento do negócio:** jornada do cliente no imobiliário, do contrato à entrega das chaves, com seus indicadores, gargalos e dores reais
+- **Conhecimento do negócio:** jornada do cliente, da prospecção ao pós venda, com seus indicadores, gargalos e dores reais
 - **Visão de processo:** gestão de projetos, procedimentos de qualidade e padronização de rotinas
 - **Rigor analítico:** formação em Direito, com cuidado especial com conformidade e LGPD
 
