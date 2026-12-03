@@ -4,19 +4,19 @@ Em transição de carreira para **Analista de Dados e BI**, com experiência jur
 
 Passei os últimos anos do lado do negócio: acompanhei lançamentos e entregas de empreendimentos, coordenei equipes de contratos e CRC e cuidei de processos de qualidade em incorporadoras. Foi nessa rotina que vi o quanto as decisões dependem de dados organizados, e hoje transformo essa experiência em análises, modelos e painéis.
 
-📍 Campo Grande, MS ·  Em busca de oportunidades como **Analista de BI** ou **Analista de Dados**
+📍 Campo Grande, MS · Em busca de oportunidades como **Analista de BI** ou **Analista de Dados**
 
 ---
 
 ## O que eu levo para a área de dados
 
-- **Conhecimento do negócio:** jornada do cliente, da prospecção ao pós venda, com seus indicadores, gargalos e dores reais
+- **Conhecimento do negócio:** jornada do cliente, da prospecção ao pós-venda, com seus indicadores, gargalos e dores reais
 - **Visão de processo:** gestão de projetos, procedimentos de qualidade e padronização de rotinas
 - **Rigor analítico:** formação em Direito, com cuidado especial com conformidade e LGPD
 
 ## Ferramentas
 
-`Python` · `SQL` · `SQLite` · `Excel avançado` · `Power BI` · `Git` · `GitHub Actions`
+`Python` · `SQL` · `SQLite` · `Excel avançado` · `Power BI` 
 
 ## Projetos
 
