@@ -16,13 +16,13 @@ Passei os últimos anos do lado do negócio: acompanhei lançamentos e entregas 
 
 ## Ferramentas
 
-`Python` · `SQL` · `SQLite` · `Excel avançado` · `Power BI` · `Power Query` · `DAX`
+`Python` · `pandas` · `SQL` · `SQLite` · `Excel avançado` · `Power BI` · `Power Query` · `DAX` · `pytest` · `GitHub Actions`
 
 ## Projetos
 
 | Projeto | O que mostra |
 |---|---|
-| [**Cada Janela é um Contrato**](https://github.com/guilherme-nunes-a/cada-janela-um-contrato) | Carteira de recebíveis e inadimplência de uma incorporadora: relatório do ERP tratado em 11 passos no Power Query, regra única de inadimplência no SQL e no DAX, painel no Power BI que mostra qual empreendimento merece atenção e quais contratos acompanhar, conferência SQL x DAX, testes e CI |
+| [**Cada Janela é um Contrato**](https://github.com/guilherme-nunes-a/cada-janela-um-contrato) | BI de gestão da carteira de uma incorporadora para o CRC e o Financeiro: relatório do ERP tratado no Power Query e em Python, regra única de inadimplência na data de corte (SQL e DAX), repasse pendente com motivo e dono, perda por distrato ao lado da taxa, parâmetros por cenário para replicar em outra empresa, conferência SQL x DAX, 39 testes e GitHub Actions |
 | [**Gestão de Plantões de Vendas**](https://github.com/guilherme-nunes-a/gestao-plantoes-vendas) · [▶️ MVP online](https://guilherme-nunes-a.github.io/gestao-plantoes-vendas/) | Case real de backoffice comercial recriado com dados fictícios: ETL em Python, modelo estrela, SQL dos indicadores, painel gerencial, testes e CI |
 | [**DIO Agent na Prática**](https://github.com/guilherme-nunes-a/dio-agent-na-pratica) | Agente de IA desenvolvido na formação "IA na Prática" da DIO |
 
