@@ -1,4 +1,4 @@
-# Olá, eu sou o Guilherme 👋
+# Olá, eu sou o Guilherme
 
 Em transição de carreira para **Analista de Dados e BI**, com experiência jurídica, contratos, relacionamento com cliente (CRC), mercado imobiliário e backoffice comercial.
 
@@ -22,9 +22,9 @@ Passei os últimos anos do lado do negócio: acompanhei lançamentos e entregas 
 
 | Projeto | O que mostra |
 |---|---|
-| [**Cada Janela é um Contrato**](https://github.com/guilherme-nunes-a/cada-janela-um-contrato) | BI de gestão da carteira de uma incorporadora para o CRC e o Financeiro: relatório do ERP tratado no Power Query e em Python, regra única de inadimplência na data de corte (SQL e DAX), repasse pendente com motivo e dono, perda por distrato ao lado da taxa, parâmetros por cenário para replicar em outra empresa, conferência SQL x DAX, 39 testes e GitHub Actions |
-| [**Gestão de Plantões de Vendas**](https://github.com/guilherme-nunes-a/gestao-plantoes-vendas) · [▶️ MVP online](https://guilherme-nunes-a.github.io/gestao-plantoes-vendas/) | Case real de backoffice comercial recriado com dados fictícios: ETL em Python, modelo estrela, SQL dos indicadores, painel gerencial, testes e CI |
-| [**DIO Agent na Prática**](https://github.com/guilherme-nunes-a/dio-agent-na-pratica) | Agente de IA desenvolvido na formação "IA na Prática" da DIO |
+| **Cada Janela é um Contrato** *(publicação em breve)* | BI de gestão da carteira de uma incorporadora para o CRC e o Financeiro. O painel mostrou R$ 1,2 milhão de repasse parado no banco esperando um novo pedido e que uma queda do atraso veio de distrato, e não da cobrança. Relatório do ERP tratado no Power Query, regra única de inadimplência em SQL e DAX, 39 testes |
+| **Gestão de Plantões de Vendas** *(publicação em breve)* | Case real de backoffice comercial recriado com dados fictícios: o MVP que criei para os gerentes de vendas lançarem os plantões, transformado em ETL em Python, modelo estrela, SQL e painel no Power BI, com testes e CI |
+| [**DIO Agent na Prática**](https://github.com/guilherme-nunes-a/dio-agent-na-pratica) | Agente de IA da formação "IA na Prática" da DIO, com uma skill que criei para o agente aprender com o próprio trabalho |
 
 > Todos os projetos usam dados fictícios gerados por script. Nenhum dado real de empresas ou pessoas é publicado.
 
